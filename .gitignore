@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env*
+!.env.example
+*.local
+coverage/
+*.zip
+test-results/
+playwright-report/
+.e2e-dist/
+supabase/.temp/
